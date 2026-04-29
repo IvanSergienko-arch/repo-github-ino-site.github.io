@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+   <meta charset="UTF-8">
+   <title>Технологии создания сайтов</title>
+   <style>
+      * {
+         box-sizing: border-box;
+      }
+      body {
+         margin: 0;
+         font-family: Arial, sans-serif;
+         background: #0f172a;
+         color: #f8fafc;
+      }
+      header {
+         background: linear-gradient(135deg, #2563eb, #7c3aed);
+         padding: 45px 20px;
+         text-align: center;
+      }
+      header h1 {
+         margin: 0;
+         font-size: 38px;
+      }
+
+      header p {
+         font-size: 18px;
+         color: #e0e7ff;
+      }
+
+      nav {
+         background: #020617;
+         padding: 15px;
+         text-align: center;
+         position: sticky;
+         top: 0;
+      }
+
+      nav a {
+         color: white;
+         text-decoration: none;
+         margin: 8px;
+         padding: 10px 18px;
+         background: #2563eb;
+         border-radius: 12px;
+         display: inline-block;
+      }
+
+      nav a:hover {
+         background: #3b82f6;
+      }
+
+      main {
+         width: 90%;
+         max-width: 1100px;
+         margin: 35px auto;
+      }
+
+      .card {
+         background: #1e293b;
+         padding: 25px;
+         border-radius: 18px;
+         margin-bottom: 25px;
+         margin-top: 25px;
+         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+
+      .card h2 {
+         color: #93c5fd;
+      }
+
+      .grid {
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+         gap: 20px;
+      }
+
+      .item {
+         background: #111827;
+         padding: 22px;
+         border-radius: 16px;
+         border: 1px solid #334155;
+      }
+
+      .item h3 {
+         color: #60a5fa;
+      }
+
+      footer {
+         background: #020617;
+         color: #cbd5e1;
+         text-align: center;
+         padding: 30px 15px;
+         margin-top: 40px;
+      }
+
+      footer a {
+         color: #93c5fd;
+         text-decoration: none;
+      }
+   </style>
+</head>
+<body>
+
+<header>
+   <h1>Технологии создания сайтов</h1>
+   <p>Учебный сайт о веб-разработке, языках программирования и создании современных страниц</p>
+</header>
+
+<nav>
+   <a href="index.html">Главная</a>
+   <a href="languages.html">Языки</a>
+   <a href="examples.html">Примеры</a>
+</nav>
+
+<main>
+   <section class="card">
+      <h2>Что такое сайт?</h2>
+      <p>
+         Сайт – это набор веб-страниц, которые открываются в браузере и связаны между собой
+         гиперссылками. Сайты могут быть информационными, учебными, развлекательными,
+         коммерческими или использоваться как онлайн-сервисы.
+      </p>
+      <p>
+         Для создания сайта применяются разные технологии: HTML, CSS, JavaScript,
+         серверные языки программирования, базы данных и системы управления контентом.
+      </p>
+   </section>
+
+   <section class="grid">
+      <div class="item">
+         <h3>HTML</h3>
+         <p>Создаёт структуру страницы: заголовки, текст, изображения, таблицы, формы и ссылки.</p>
+      </div>
+
+      <div class="item">
+         <h3>CSS</h3>
+         <p>Отвечает за внешний вид сайта: цвета, шрифты, отступы, анимации и адаптивность.</p>
+      </div>
+
+      <div class="item">
+         <h3>JavaScript</h3>
+         <p>Добавляет интерактивность: кнопки, меню, всплывающие окна, слайдеры и обработку действий.</p>
+      </div>
+
+      <div class="item">
+         <h3>Базы данных</h3>
+         <p>Хранят информацию сайта: пользователей, товары, статьи, комментарии и настройки.</p>
+      </div>
+   </section>
+
+   <section class="card">
+      <h2>Почему важно знать веб-технологии?</h2>
+      <p>
+         Веб-технологии используются почти везде: в интернет-магазинах, социальных сетях,
+         онлайн-банках, образовательных платформах, блогах и личных сайтах.
+      </p>
+   </section>
+</main>
+
+<footer>
+   <p><b>Cайт о технологиях создания сайтов</b></p>
+   <p>Страницы сайта: Главная | Языки | Примеры</p>
+   <p>Создано нар HTML, CSS и JavaScript</p>
+   <p><a href="languages.html">Перейти к языкам веб-разработки</a></p>
+</footer>
+
+<script>
+   console.log("Главная страница загружена");
+</script>
+
+</body>
+</html>
